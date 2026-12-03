@@ -98,13 +98,15 @@ def _parse_event_date(value: Any) -> date | None:
     """Pranon 'YYYY', 'YYYY-MM', 'YYYY-MM-DD' ose ISO me orë; kthen datën e fillimit."""
     if not isinstance(value, str) or not value:
         return None
-    first = value.split("/")[0]  # GBIF mund të japë intervale 'a/b'
-    for fmt in ("%Y-%m-%dT%H:%M:%S", "%Y-%m-%dT%H:%M", "%Y-%m-%d", "%Y-%m", "%Y"):
-        try:
-            return datetime.strptime(first[: len(datetime.now().strftime(fmt))], fmt).date()
-        except ValueError:
-            continue
-    return None
+    first = value.strip().split("/")[0].split("T")[0]  # intervale 'a/b' → fillimi; ora hiqet
+    # Formati sipas gjatësisë së saktë (Java 3: "2021-13-45" nuk lexohet më si "2021")
+    fmt = {10: "%Y-%m-%d", 7: "%Y-%m", 4: "%Y"}.get(len(first))
+    if fmt is None:
+        return None
+    try:
+        return datetime.strptime(first, fmt).date()
+    except ValueError:
+        return None
 
 
 def validate_record(rec: dict, today: date | None = None) -> list[str]:

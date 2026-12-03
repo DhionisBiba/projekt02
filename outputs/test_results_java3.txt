@@ -1,0 +1,28 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.10.11, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\nisin\OneDrive\Desktop\projekt02\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\nisin\OneDrive\Desktop\projekt02
+configfile: pytest.ini
+testpaths: tests
+collecting ... collected 18 items
+
+tests/test_gbif_probe_lib.py::test_summarize_keeps_structure PASSED      [  5%]
+tests/test_gbif_probe_lib.py::test_summarize_rejects_unexpected_payload PASSED [ 11%]
+tests/test_gbif_probe_lib.py::test_field_coverage PASSED                 [ 16%]
+tests/test_gbif_probe_lib.py::test_validate_good_record PASSED           [ 22%]
+tests/test_gbif_probe_lib.py::test_validate_flags_problems PASSED        [ 27%]
+tests/test_gbif_probe_lib.py::test_validate_missing_and_invalid_date PASSED [ 33%]
+tests/test_gbif_probe_lib.py::test_bbox_wkt_and_params PASSED            [ 38%]
+tests/test_java2_sample.py::test_flatten_has_contract_columns_and_keeps_values PASSED [ 44%]
+tests/test_java2_sample.py::test_missing_and_unexpected_formats PASSED   [ 50%]
+tests/test_java2_sample.py::test_sha256_stable PASSED                    [ 55%]
+tests/test_java2_sample.py::test_pandas_summary_and_filters PASSED       [ 61%]
+tests/test_probe_script_offline.py::test_probe_writes_preview PASSED     [ 66%]
+tests/test_quality.py::test_invalid_dates PASSED                         [ 72%]
+tests/test_quality.py::test_missing_and_out_of_range_coordinates PASSED  [ 77%]
+tests/test_quality.py::test_duplicate_same_id PASSED                     [ 83%]
+tests/test_quality.py::test_same_name_date_different_ids_not_merged PASSED [ 88%]
+tests/test_quality.py::test_flow_counts_one_primary_reason PASSED        [ 94%]
+tests/test_quality.py::test_raw_files_match_manifest PASSED              [100%]
+
+============================= 18 passed in 0.93s ==============================

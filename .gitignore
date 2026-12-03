@@ -3,5 +3,6 @@ __pycache__/
 .pytest_cache/
 *.pyc
 .env
-data/raw/*
-!data/raw/.gitkeep
+# Java 3: data/raw/ ruhet në git (≈6 MB) sepse është dorëzim i javës dhe baza e riprodhueshmërisë.
+# Nëse shkarkimi i plotë (Occurrence Download) del shumë i madh, ruhet vetëm manifesti + DOI.
+data/raw/*.zip

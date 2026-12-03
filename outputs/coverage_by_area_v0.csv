@@ -1,0 +1,7 @@
+area_id,taxon,n_records,year_min,year_max,n_distinct_years,pct_with_coordinates,pct_with_uncertainty,pct_with_media,n_datasets,top_dataset,fields_with_gaps,n_retained
+dajti,Lepidoptera,285,2007,2025,12,100%,56%,56%,8,"Observation.org, Nature data from around the World",occurrence_id;coord_uncertainty_m,280
+dajti,Odonata,12,2023,2024,2,100%,42%,100%,2,iNaturalist research-grade observations,coord_uncertainty_m,12
+divjake_karavasta,Lepidoptera,289,2014,2025,11,100%,94%,76%,4,iNaturalist research-grade observations,occurrence_id;coord_uncertainty_m,281
+divjake_karavasta,Odonata,209,2016,2025,8,100%,94%,79%,4,iNaturalist research-grade observations,occurrence_id;coord_uncertainty_m,201
+llogara,Lepidoptera,239,2011,2025,12,100%,65%,41%,7,"Observation.org, Nature data from around the World",occurrence_id;coord_uncertainty_m,228
+llogara,Odonata,21,2018,2025,5,100%,95%,76%,4,"Observation.org, Nature data from around the World",occurrence_id;coord_uncertainty_m;family,19

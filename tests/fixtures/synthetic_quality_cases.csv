@@ -1,0 +1,16 @@
+gbif_id,occurrence_id,dataset_key,dataset_name,scientific_name,taxon_rank,order,event_date,year,lat,lon,coord_uncertainty_m,issues,occurrence_status,recorded_by_hash,area_id,iucn_category,validation_status,synthetic,case
+SYN-001,syn-occ-001,SYN-DATASET-A,Dataset sintetik A,Testus exemplaris,SPECIES,Lepidoptera,2021-06-10,2021,40.21,19.58,10,,PRESENT,obs01,llogara,LC,,TRUE,rekord i rregullt (kontroll)
+SYN-002,syn-occ-002,SYN-DATASET-A,Dataset sintetik A,Testus exemplaris,SPECIES,Lepidoptera,2021-13-45,2021,40.21,19.58,10,,PRESENT,obs01,llogara,LC,,TRUE,data e pavlefshme (muaji 13)
+SYN-003,syn-occ-003,SYN-DATASET-A,Dataset sintetik A,Testus exemplaris,SPECIES,Lepidoptera,2099-05-01,2099,40.21,19.58,10,,PRESENT,obs01,llogara,LC,,TRUE,data në të ardhmen
+SYN-004,syn-occ-004,SYN-DATASET-A,Dataset sintetik A,Fictiva alata,SPECIES,Odonata,2022-07-01,2022,,,,,PRESENT,obs02,divjake_karavasta,LC,,TRUE,koordinata bosh
+SYN-005,syn-occ-005,SYN-DATASET-A,Dataset sintetik A,Fictiva alata,SPECIES,Odonata,2022-07-01,2022,95.0,19.45,10,,PRESENT,obs02,divjake_karavasta,LC,,TRUE,gjerësi jashtë intervalit (95)
+SYN-006,syn-occ-006,SYN-DATASET-A,Dataset sintetik A,Fictiva alata,SPECIES,Odonata,2022-07-01,2022,0,0,10,ZERO_COORDINATE,PRESENT,obs02,divjake_karavasta,LC,,TRUE,koordinata (0 0) me flamur
+SYN-001,syn-occ-001,SYN-DATASET-A,Dataset sintetik A,Testus exemplaris,SPECIES,Lepidoptera,2021-06-10,2021,40.21,19.58,10,,PRESENT,obs01,llogara,LC,,TRUE,dublikatë me të njëjtin ID si rreshti i parë
+SYN-008,syn-occ-008,SYN-DATASET-A,Dataset sintetik A,Imaginaria colorata,SPECIES,Lepidoptera,2023-05-20,2023,41.35,19.95,5,,PRESENT,obs03,dajti,LC,,TRUE,i njëjti emër + datë + vend si SYN-009 por ID tjetër (dataset A)
+SYN-009,syn-occ-009,SYN-DATASET-B,Dataset sintetik B,Imaginaria colorata,SPECIES,Lepidoptera,2023-05-20,2023,41.352,19.951,5,,PRESENT,obs99,dajti,LC,,TRUE,i njëjti emër + datë + vend si SYN-008 por ID tjetër (dataset B)
+SYN-010,syn-occ-010,SYN-DATASET-A,Dataset sintetik A,Testus exemplaris,SPECIES,Lepidoptera,2021-06-11,2021,40.22,19.59,5000,,PRESENT,obs01,llogara,LC,,TRUE,pasiguri 5000 m (mbi pragun)
+SYN-011,syn-occ-011,SYN-DATASET-A,Dataset sintetik A,Testus exemplaris,SPECIES,Lepidoptera,2021-06-12,2021,40.22,19.59,,COORDINATE_ROUNDED,PRESENT,obs01,llogara,LC,,TRUE,pasiguria mungon + koordinata të rrumbullakosura
+SYN-012,syn-occ-012,SYN-DATASET-A,Dataset sintetik A,Testus exemplaris,SPECIES,Lepidoptera,2020-06-12,2021,40.22,19.59,10,RECORDED_DATE_MISMATCH,PRESENT,obs01,llogara,LC,,TRUE,viti te eventDate (2020) ≠ year (2021)
+SYN-013,syn-occ-013,SYN-DATASET-A,Dataset sintetik A,Testus exemplaris,SPECIES,Lepidoptera,2021-06-13,2021,40.22,19.59,10,COUNTRY_COORDINATE_MISMATCH,PRESENT,obs01,llogara,LC,,TRUE,flamur gjeohapësinor i rëndë
+SYN-014,syn-occ-014,SYN-DATASET-A,Dataset sintetik A,Testus exemplaris,SPECIES,Lepidoptera,,,40.22,19.59,5000,,PRESENT,obs01,llogara,LC,,TRUE,disa probleme: pa datë + pasiguri 5000 m
+SYN-015,syn-occ-015,SYN-DATASET-A,Dataset sintetik A,Fictiva,GENUS,Odonata,2024-08-01,2024,40.95,19.47,20,TAXON_MATCH_FUZZY,ABSENT,obs02,divjake_karavasta,EN,,TRUE,status ABSENT + takson vetëm gjini + specie e ndjeshme

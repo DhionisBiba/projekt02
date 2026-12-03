@@ -1,4 +1,4 @@
-# Data contract — v1
+# Data contract — v1.1 (kontrolluar në Javën 3)
 
 **Statusi:** v1, verifikuar më 26.11.2026 me mostrën reale (`data/sample/`, 233 rekorde nga 6 kërkime). Ndryshimet nga v0 janë shënuar me 🆕. Vendimet: `research/decision_log.md`.
 
@@ -64,3 +64,25 @@ Gjenden në mostër dhe janë të dobishme, por nuk janë ende në CSV:
 - `src/ingest/gbif_probe_lib.py → validate_record`: mungon ID, mungon takson, mungojnë koordinatat, koordinata jashtë kufijve, datë e pavlefshme ose në të ardhmen, prania e issue flags.
 - `src/ingest/sample_lib.py → unexpected_formats`: data me interval, data vetëm me vit, pasiguri jo numerike, rank i papritur.
 - Testet: `tests/` (12 teste).
+
+## Java 3 — `data/processed/preview_v0.csv` (kontrolluar me 1 055 rekorde reale)
+
+Skedari i punës i ETL v0. Krijohet nga `src/ingest/normalize.py`; raw nuk ndryshohet (kontroll me SHA-256). Transformimet janë te `data/processed/preview_v0.meta.json`.
+
+| Kolona | Burimi | Bosh (nga 1 055) | Shënim |
+|---|---|---|---|
+| `gbif_id` | `gbifID` | 0 | ID kryesore; kontrollohet për përsëritje |
+| `occurrence_id` | `occurrenceID` | 32 | Mungon te disa datasete |
+| `dataset_key`, `dataset_name` | `datasetKey`, `datasetName` / API e dataseteve | 0 | `dataset_name_source` tregon nga erdhi emri |
+| `basis_of_record`, `occurrence_status` | GBIF | 0 | Tani ka edhe `MATERIAL_SAMPLE` dhe `PRESERVED_SPECIMEN` (iBOL, INSDC) |
+| `scientific_name`, `taxon_rank`, `order`, `family`, `genus` | GBIF | `family` mungon te disa | Kujdes: BIN-et “BOLD:…” kanë rank `UNRANKED` |
+| `iucn_category` 🆕 | `iucnRedListCategory` | 0 | Në të dhënat: NE 759, LC 296; asnjë VU/EN/CR |
+| `event_date`, `year`, `month` | GBIF | 0 | Parser i rreptë (D19) |
+| `lat`, `lon`, `coord_uncertainty_m` | GBIF | pasiguria: 245 | Pasiguria mungon te 23% e rekordeve |
+| `issues` | `issues` (listë → `;`) | — | Të gjithë flamujt ruhen |
+| `record_license`, `n_media`, `media_licenses` | GBIF | — | Licenca e fotos ≠ licenca e rekordit |
+| `recorded_by_hash` 🆕 | `recordedBy` → SHA-256 (12) | — | Emri i vrojtuesit nuk kopjohet (D18) |
+| `area_id`, `taxon_query`, `source_file` 🆕 | ETL | 0 | Gjurmimi te skedari raw |
+| `validation_status` 🆕 | `src/quality/validate.py` | 0 | `ok` / `warning` / `excluded` |
+| `primary_exclusion_reason`, `exclusion_reasons`, `review_flags` 🆕 | `src/quality/validate.py` | — | Një arsye kryesore + të gjitha arsyet (D15) |
+

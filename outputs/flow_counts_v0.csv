@@ -1,0 +1,24 @@
+stage,reason,n,note
+1_raw,all,1055,rekorde nga data/raw (një rresht = një rekord GBIF)
+2_excluded,duplicate_id,0,arsyeja kryesore
+2_excluded,missing_id,0,arsyeja kryesore
+2_excluded,missing_taxon,0,arsyeja kryesore
+2_excluded,missing_coordinates,0,arsyeja kryesore
+2_excluded,coordinates_out_of_range,0,arsyeja kryesore
+2_excluded,zero_coordinate,0,arsyeja kryesore
+2_excluded,geospatial_issue,0,arsyeja kryesore
+2_excluded,invalid_date,0,arsyeja kryesore
+2_excluded,year_out_of_range,0,arsyeja kryesore
+2_excluded,status_not_present,0,arsyeja kryesore
+2_excluded,uncertainty_gt_max,34,arsyeja kryesore
+2_excluded,TOTAL,34,N_excluded
+3_after_checks,all,1021,N_pas_kontrolleve
+4_flagged_for_review,TOTAL,711,"të mbajtur, por me ≥1 flamur për shqyrtim"
+4_flagged_for_review,missing_uncertainty,245,një rekord mund të ketë disa flamuj
+4_flagged_for_review,year_mismatch,0,një rekord mund të ketë disa flamuj
+4_flagged_for_review,taxon_match_issue,72,një rekord mund të ketë disa flamuj
+4_flagged_for_review,rank_above_species,55,një rekord mund të ketë disa flamuj
+4_flagged_for_review,gbif_issue_other,491,një rekord mund të ketë disa flamuj
+4_flagged_for_review,possible_duplicate,15,një rekord mund të ketë disa flamuj
+5_retained,all,1021,N_retained (ok + warning)
+check,N_raw == N_retained + N_excluded,1,1 = e saktë

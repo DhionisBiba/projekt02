@@ -1,0 +1,19 @@
+{
+  "_shenim": "Konfigurimi i ETL v0 (Java 3). Zonat lexohen nga areas_file. Të gjitha vlerat janë provizore deri në vendimin e Javës 4.",
+  "version": "etl-v0-java3",
+  "areas_file": "configs/areas.json",
+  "taxa": ["Lepidoptera", "Odonata"],
+  "years": {"from": 2000, "to": 2025},
+  "search_filters": {
+    "country": "AL",
+    "hasCoordinate": null,
+    "hasGeospatialIssue": null
+  },
+  "_search_filters_shenim": "null = filtri NUK dërgohet te GBIF. Në ETL v0 i marrim edhe rekordet pa koordinata ose me probleme gjeohapësinore, që t'i numërojmë te flow_counts në vend që t'i fshehim.",
+  "paging": {"page_size": 300, "max_records_per_query": 5000},
+  "http": {"timeout_s": 30, "retries": 3, "pause_between_requests_s": 0.5},
+  "rules": {
+    "max_coord_uncertainty_m": 1000,
+    "allowed_occurrence_status": ["PRESENT", "DETECTED"]
+  }
+}

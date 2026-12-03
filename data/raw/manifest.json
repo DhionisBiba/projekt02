@@ -1,0 +1,288 @@
+{
+  "description": "ETL v0 — përgjigje origjinale nga GBIF Occurrence Search, të pandryshuara.",
+  "doi": null,
+  "doi_note": "API Search nuk krijon DOI. DOI regjistrohet vetëm për GBIF Occurrence Download.",
+  "source": "GBIF.org",
+  "endpoint": "https://api.gbif.org/v1/occurrence/search",
+  "config_file": "configs/etl_v0.json",
+  "config_version": "etl-v0-java3",
+  "areas_version": "v0.1-java1",
+  "started_at_utc": "2026-12-03T15:12:51+00:00",
+  "taxa": [
+    {
+      "name": "Lepidoptera",
+      "taxonKey": 797,
+      "rank": "ORDER",
+      "ok": true,
+      "url": "https://api.gbif.org/v1/species/match?name=Lepidoptera&kingdom=Animalia&strict=true"
+    },
+    {
+      "name": "Odonata",
+      "taxonKey": 789,
+      "rank": "ORDER",
+      "ok": true,
+      "url": "https://api.gbif.org/v1/species/match?name=Odonata&kingdom=Animalia&strict=true"
+    }
+  ],
+  "queries": [
+    {
+      "area_id": "divjake_karavasta",
+      "taxon": "Lepidoptera",
+      "pages": [
+        {
+          "offset": 0,
+          "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=797&geometry=POLYGON%28%2819.38+40.85%2C+19.56+40.85%2C+19.56+41.05%2C+19.38+41.05%2C+19.38+40.85%29%29&year=2000%2C2025&limit=300&offset=0&country=AL",
+          "params": {
+            "taxonKey": 797,
+            "geometry": "POLYGON((19.38 40.85, 19.56 40.85, 19.56 41.05, 19.38 41.05, 19.38 40.85))",
+            "year": "2000,2025",
+            "limit": 300,
+            "offset": 0,
+            "country": "AL"
+          },
+          "requested_at_utc": "2026-12-03T15:12:51+00:00",
+          "status": "ok",
+          "file": "data/raw/divjake_karavasta__Lepidoptera__p000.json",
+          "sha256": "86fe7be2f7cf7052fbf718041964ca293e0f977e6ef47f3c41942cbf1183e2e0",
+          "bytes": 1837276,
+          "n_records": 289,
+          "end_of_records": true,
+          "dataset_keys": [
+            "040c5662-da76-4782-a48e-cdea1892d14c",
+            "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+            "6ac3f774-d9fb-4796-b3e9-92bf6c81c084",
+            "8a863029-f435-446a-821e-275f4f641165"
+          ]
+        }
+      ],
+      "status": "ok",
+      "count_reported_by_gbif": 289,
+      "n_records_saved": 289,
+      "complete": true
+    },
+    {
+      "area_id": "divjake_karavasta",
+      "taxon": "Odonata",
+      "pages": [
+        {
+          "offset": 0,
+          "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=789&geometry=POLYGON%28%2819.38+40.85%2C+19.56+40.85%2C+19.56+41.05%2C+19.38+41.05%2C+19.38+40.85%29%29&year=2000%2C2025&limit=300&offset=0&country=AL",
+          "params": {
+            "taxonKey": 789,
+            "geometry": "POLYGON((19.38 40.85, 19.56 40.85, 19.56 41.05, 19.38 41.05, 19.38 40.85))",
+            "year": "2000,2025",
+            "limit": 300,
+            "offset": 0,
+            "country": "AL"
+          },
+          "requested_at_utc": "2026-12-03T15:12:52+00:00",
+          "status": "ok",
+          "file": "data/raw/divjake_karavasta__Odonata__p000.json",
+          "sha256": "3aae2232ddc75a8df8f78ab71c20c4dff6938319a6865b38b2ec656240d6328d",
+          "bytes": 1291837,
+          "n_records": 209,
+          "end_of_records": true,
+          "dataset_keys": [
+            "040c5662-da76-4782-a48e-cdea1892d14c",
+            "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+            "6ac3f774-d9fb-4796-b3e9-92bf6c81c084",
+            "8a863029-f435-446a-821e-275f4f641165"
+          ]
+        }
+      ],
+      "status": "ok",
+      "count_reported_by_gbif": 209,
+      "n_records_saved": 209,
+      "complete": true
+    },
+    {
+      "area_id": "llogara",
+      "taxon": "Lepidoptera",
+      "pages": [
+        {
+          "offset": 0,
+          "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=797&geometry=POLYGON%28%2819.52+40.17%2C+19.63+40.17%2C+19.63+40.25%2C+19.52+40.25%2C+19.52+40.17%29%29&year=2000%2C2025&limit=300&offset=0&country=AL",
+          "params": {
+            "taxonKey": 797,
+            "geometry": "POLYGON((19.52 40.17, 19.63 40.17, 19.63 40.25, 19.52 40.25, 19.52 40.17))",
+            "year": "2000,2025",
+            "limit": 300,
+            "offset": 0,
+            "country": "AL"
+          },
+          "requested_at_utc": "2026-12-03T15:12:53+00:00",
+          "status": "ok",
+          "file": "data/raw/llogara__Lepidoptera__p000.json",
+          "sha256": "9d43ca2d6c05afe3abd40e6076544b292efc66963c5415168754b601dfc517ea",
+          "bytes": 1335413,
+          "n_records": 239,
+          "end_of_records": true,
+          "dataset_keys": [
+            "040c5662-da76-4782-a48e-cdea1892d14c",
+            "2282809d-f37b-4568-9164-72ca2d17227b",
+            "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+            "6ac3f774-d9fb-4796-b3e9-92bf6c81c084",
+            "8a863029-f435-446a-821e-275f4f641165",
+            "d5ba9c82-ee3d-4987-84de-363abbda870b",
+            "d8cd16ba-bb74-4420-821e-083f2bac17c2"
+          ]
+        }
+      ],
+      "status": "ok",
+      "count_reported_by_gbif": 239,
+      "n_records_saved": 239,
+      "complete": true
+    },
+    {
+      "area_id": "llogara",
+      "taxon": "Odonata",
+      "pages": [
+        {
+          "offset": 0,
+          "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=789&geometry=POLYGON%28%2819.52+40.17%2C+19.63+40.17%2C+19.63+40.25%2C+19.52+40.25%2C+19.52+40.17%29%29&year=2000%2C2025&limit=300&offset=0&country=AL",
+          "params": {
+            "taxonKey": 789,
+            "geometry": "POLYGON((19.52 40.17, 19.63 40.17, 19.63 40.25, 19.52 40.25, 19.52 40.17))",
+            "year": "2000,2025",
+            "limit": 300,
+            "offset": 0,
+            "country": "AL"
+          },
+          "requested_at_utc": "2026-12-03T15:12:54+00:00",
+          "status": "ok",
+          "file": "data/raw/llogara__Odonata__p000.json",
+          "sha256": "bec850f4f14fcd1c47c29a70e711fdd63e585b1f6ea63990ef2ea6585756c1dc",
+          "bytes": 130338,
+          "n_records": 21,
+          "end_of_records": true,
+          "dataset_keys": [
+            "2282809d-f37b-4568-9164-72ca2d17227b",
+            "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+            "6ac3f774-d9fb-4796-b3e9-92bf6c81c084",
+            "8a863029-f435-446a-821e-275f4f641165"
+          ]
+        }
+      ],
+      "status": "ok",
+      "count_reported_by_gbif": 21,
+      "n_records_saved": 21,
+      "complete": true
+    },
+    {
+      "area_id": "dajti",
+      "taxon": "Lepidoptera",
+      "pages": [
+        {
+          "offset": 0,
+          "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=797&geometry=POLYGON%28%2819.85+41.3%2C+20.05+41.3%2C+20.05+41.47%2C+19.85+41.47%2C+19.85+41.3%29%29&year=2000%2C2025&limit=300&offset=0&country=AL",
+          "params": {
+            "taxonKey": 797,
+            "geometry": "POLYGON((19.85 41.3, 20.05 41.3, 20.05 41.47, 19.85 41.47, 19.85 41.3))",
+            "year": "2000,2025",
+            "limit": 300,
+            "offset": 0,
+            "country": "AL"
+          },
+          "requested_at_utc": "2026-12-03T15:12:54+00:00",
+          "status": "ok",
+          "file": "data/raw/dajti__Lepidoptera__p000.json",
+          "sha256": "3f0d03e5d29aed5f4fcafc22cd0da1aa04cc8fad9eeacaf52737a3a96133e658",
+          "bytes": 1697408,
+          "n_records": 285,
+          "end_of_records": true,
+          "dataset_keys": [
+            "040c5662-da76-4782-a48e-cdea1892d14c",
+            "2282809d-f37b-4568-9164-72ca2d17227b",
+            "299b043b-4564-46f3-89ae-67b50bc7718d",
+            "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+            "6ac3f774-d9fb-4796-b3e9-92bf6c81c084",
+            "8a863029-f435-446a-821e-275f4f641165",
+            "d5ba9c82-ee3d-4987-84de-363abbda870b",
+            "d8cd16ba-bb74-4420-821e-083f2bac17c2"
+          ]
+        }
+      ],
+      "status": "ok",
+      "count_reported_by_gbif": 285,
+      "n_records_saved": 285,
+      "complete": true
+    },
+    {
+      "area_id": "dajti",
+      "taxon": "Odonata",
+      "pages": [
+        {
+          "offset": 0,
+          "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=789&geometry=POLYGON%28%2819.85+41.3%2C+20.05+41.3%2C+20.05+41.47%2C+19.85+41.47%2C+19.85+41.3%29%29&year=2000%2C2025&limit=300&offset=0&country=AL",
+          "params": {
+            "taxonKey": 789,
+            "geometry": "POLYGON((19.85 41.3, 20.05 41.3, 20.05 41.47, 19.85 41.47, 19.85 41.3))",
+            "year": "2000,2025",
+            "limit": 300,
+            "offset": 0,
+            "country": "AL"
+          },
+          "requested_at_utc": "2026-12-03T15:12:55+00:00",
+          "status": "ok",
+          "file": "data/raw/dajti__Odonata__p000.json",
+          "sha256": "a12047f2f3f49296e2bd554ac41b118e97fbb517088d5016f19c5f4958546c52",
+          "bytes": 75282,
+          "n_records": 12,
+          "end_of_records": true,
+          "dataset_keys": [
+            "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+            "8a863029-f435-446a-821e-275f4f641165"
+          ]
+        }
+      ],
+      "status": "ok",
+      "count_reported_by_gbif": 12,
+      "n_records_saved": 12,
+      "complete": true
+    }
+  ],
+  "datasets": {
+    "040c5662-da76-4782-a48e-cdea1892d14c": {
+      "title": "International Barcode of Life project (iBOL)",
+      "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+      "publisher_key": "b3bf3a83-1f68-4541-a03f-330d30d567f5"
+    },
+    "2282809d-f37b-4568-9164-72ca2d17227b": {
+      "title": "izeltlabuak.hu observations validated to species level",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "publisher_key": "1ecaad1e-29a1-4af8-8098-40d942ae522d"
+    },
+    "299b043b-4564-46f3-89ae-67b50bc7718d": {
+      "title": "TLM Tiroler Landesmuseen Entomologie",
+      "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+      "publisher_key": "f9912a00-84a9-11d9-8952-b8a03c50a862"
+    },
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": {
+      "title": "iNaturalist Research-grade Observations",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "publisher_key": "28eb1a3f-1c15-4a95-931a-4af90ecb574d"
+    },
+    "6ac3f774-d9fb-4796-b3e9-92bf6c81c084": {
+      "title": "NABU|naturgucker",
+      "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+      "publisher_key": "bb646dff-a905-4403-a49b-6d378c2cf0d9"
+    },
+    "8a863029-f435-446a-821e-275f4f641165": {
+      "title": "Observation.org, Nature data from around the World",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "publisher_key": "c8d737e0-2ff8-42e8-b8fc-6b805d26fc5f"
+    },
+    "d5ba9c82-ee3d-4987-84de-363abbda870b": {
+      "title": "BCE butterfly data Greece and surrounding countries",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "publisher_key": "0510c602-bf08-4c96-af10-82da8bd3c2a3"
+    },
+    "d8cd16ba-bb74-4420-821e-083f2bac17c2": {
+      "title": "INSDC Sequences",
+      "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+      "publisher_key": "ada9d123-ddb4-467d-8891-806ea8d94230"
+    }
+  },
+  "finished_at_utc": "2026-12-03T15:13:01+00:00",
+  "n_records_total": 1055
+}
